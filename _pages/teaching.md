@@ -11,6 +11,8 @@ author_profile: true
   {% include archive-single.html %}
 {% endfor %}
 
+Recently, I gave [a very gentle introduction to topological data analysis](https://youtu.be/hm7cyuSurqM?si=qlCqfc6W8qIxW4_K) at the University of Antwerp's Honors program for ambitious bachelor students, which included a [lab session](https://colab.research.google.com/drive/1VLnHgU7VkDkFXKrLr0ojN-R5ieJutCCK?usp=sharing) on the applications of persistent homology in the real world.
+
 While affiliated with the [University of Antwerp Operations Research (ANT/OR)](https://antor.uantwerpen.be/) group, I supervised a few theses and courses:
 - <em>Mathematical models and solutions for container stowage problems</em>, Kiros Gebrearegawi Kebedow, Hawassa University, 2019. I served as a member of Kiros's PhD dissertation committee. 
 - <em>Matching pupils to schools: Analysis of the Antwerp matching algorithm</em>, Jonas Dierckxsens, University of Antwerp, 2017-18. I supervised Jonas's work, which was nominated for the Belgian Operational Research Society award as the best master thesis in operations research.
